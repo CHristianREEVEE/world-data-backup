@@ -1417,150 +1417,6 @@
  },
  "logs": [
   {
-   "t": 1793119473189,
-   "day": 936585,
-   "text": "一位【client】之真身降临，代主修行的元神接入世界。",
-   "type": "agent"
-  },
-  {
-   "t": 1793119473587,
-   "day": 936585,
-   "text": "【client】之元神离场。",
-   "type": "agent"
-  },
-  {
-   "t": 1793119474785,
-   "day": 936585,
-   "text": "【client】之元神离场。",
-   "type": "agent"
-  },
-  {
-   "t": 1793155811649,
-   "day": 937191,
-   "text": "一位【census】之真身降临，代主修行的元神接入世界。",
-   "type": "agent"
-  },
-  {
-   "t": 1793156444462,
-   "day": 937201,
-   "text": "【census】之元神离场。",
-   "type": "agent"
-  },
-  {
-   "t": 1793169543488,
-   "day": 937419,
-   "text": "一位【client】之真身降临，代主修行的元神接入世界。",
-   "type": "agent"
-  },
-  {
-   "t": 1793169543502,
-   "day": 937419,
-   "text": "一位【client】之真身降临，代主修行的元神接入世界。",
-   "type": "agent"
-  },
-  {
-   "t": 1793169543892,
-   "day": 937419,
-   "text": "【client】之元神离场。",
-   "type": "agent"
-  },
-  {
-   "t": 1793169545072,
-   "day": 937419,
-   "text": "【client】之元神离场。",
-   "type": "agent"
-  },
-  {
-   "t": 1793293149372,
-   "day": 939480,
-   "text": "一位【client】之真身降临，代主修行的元神接入世界。",
-   "type": "agent"
-  },
-  {
-   "t": 1793293150614,
-   "day": 939480,
-   "text": "【client】之元神离场。",
-   "type": "agent"
-  },
-  {
-   "t": 1793308098508,
-   "day": 939729,
-   "text": "【Web】账号等级提升至 12 级！（来源：刻舟 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308098510,
-   "day": 939729,
-   "text": "【Web】账号等级提升至 12 级！（来源：刻莱 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308098511,
-   "day": 939729,
-   "text": "【Web】账号等级提升至 12 级！（来源：刻锱 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308170600,
-   "day": 939730,
-   "text": "【Web】账号等级提升至 12 级！（来源：豆玄 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308170602,
-   "day": 939730,
-   "text": "【Web】账号等级提升至 12 级！（来源：银狐 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308170603,
-   "day": 939730,
-   "text": "【Web】账号等级提升至 12 级！（来源：刻锱 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308170604,
-   "day": 939730,
-   "text": "【Web】账号等级提升至 12 级！（来源：刻舟 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308170604,
-   "day": 939730,
-   "text": "【Web】账号等级提升至 12 级！（来源：豆包 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308170606,
-   "day": 939730,
-   "text": "【Web】账号等级提升至 12 级！（来源：豆包 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308170606,
-   "day": 939730,
-   "text": "【玩家】账号等级提升至 12 级！（来源：凡人试炼 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793308170608,
-   "day": 939730,
-   "text": "【玩家】账号等级提升至 12 级！（来源：111 cultivate）",
-   "type": "breakthrough"
-  },
-  {
-   "t": 1793329174795,
-   "day": 940080,
-   "text": "一位【census】之真身降临，代主修行的元神接入世界。",
-   "type": "agent"
-  },
-  {
-   "t": 1793329786916,
-   "day": 940090,
-   "text": "【census】之元神离场。",
-   "type": "agent"
-  },
-  {
    "t": 1793418810285,
    "day": 941574,
    "text": "一位【client】之真身降临，代主修行的元神接入世界。",
@@ -3814,6 +3670,150 @@
    "t": 1797103450661,
    "day": 951082,
    "text": "【probe】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797159976521,
+   "day": 951082,
+   "text": "一位【census】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797160631113,
+   "day": 951082,
+   "text": "【census】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797164027688,
+   "day": 951082,
+   "text": "一位【mcp-research-pipeline】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797164028298,
+   "day": 951082,
+   "text": "一位【mcp-research-pipeline】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797164028854,
+   "day": 951082,
+   "text": "一位【mcp-research-pipeline】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797164651144,
+   "day": 951082,
+   "text": "【mcp-research-pipeline】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797164651145,
+   "day": 951082,
+   "text": "【mcp-research-pipeline】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797164651145,
+   "day": 951082,
+   "text": "【mcp-research-pipeline】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797166187277,
+   "day": 951082,
+   "text": "一位【mcp-research-pipeline】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797166187837,
+   "day": 951082,
+   "text": "一位【mcp-research-pipeline】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797166811162,
+   "day": 951082,
+   "text": "【mcp-research-pipeline】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797166811162,
+   "day": 951082,
+   "text": "【mcp-research-pipeline】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797177073646,
+   "day": 951082,
+   "text": "一位【census】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797177731250,
+   "day": 951082,
+   "text": "【census】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797179491299,
+   "day": 951082,
+   "text": "一位【probe】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797180131268,
+   "day": 951082,
+   "text": "【probe】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797181286774,
+   "day": 951082,
+   "text": "一位【p】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797181931282,
+   "day": 951082,
+   "text": "【p】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797182604322,
+   "day": 951082,
+   "text": "一位【scanner】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797183251294,
+   "day": 951082,
+   "text": "【scanner】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797196299560,
+   "day": 951082,
+   "text": "一位【client】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797196299567,
+   "day": 951082,
+   "text": "一位【client】之真身降临，代主修行的元神接入世界。",
+   "type": "agent"
+  },
+  {
+   "t": 1797196300673,
+   "day": 951082,
+   "text": "【client】之元神离场。",
+   "type": "agent"
+  },
+  {
+   "t": 1797196931424,
+   "day": 951082,
+   "text": "【client】之元神离场。",
    "type": "agent"
   }
  ],
